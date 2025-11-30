@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <link rel="shortcut icon" href="asset/icon.PNG" type="image/x-icon">
+
+     <style>
+        body{
+            margin: 0;
+            font-family: Arial, sans-serif;
+        } 
+
+        header{
+            background: #5d83f5;
+            padding: 15px;
+        }
+
+        nav a{
+            color: white;
+            margin: 0 15px;
+            text-decoration:none;
+            font-weight: bold;
+            
+        }
+        header{text-align: center;}
+
+        nav a:hover{
+            color: orange;
+        }
+
+        section{
+            padding: 40px;
+        }
+
+        footer{
+            background: #5d83f5;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        table{
+            border-collapse: separate;
+            width: 60%;
+        }
+        table,th,td{
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        form input, form textarea, form button{
+            width: 100%;
+            margin: 10px 0;
+            padding: 12px;
+        }
+
+        form button{
+            background: #5d83f5;
+            color: white;
+            cursor: pointer;
+        }
+        .audio{
+            background-color: rgb(155, 204, 85);
+            margin-left: 50px;
+        }
+
+        form button:hover{
+            background: orange;
+        }
+        #telech :hover{
+
+            border: 2px dashed black;
+            background-color: bisque;
+            margin-left: 20px;
+            margin-right: 600px;
+        }
+    </style> 
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#work">Work</a>
+            <a href="#resume">Resume</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home section-->
+    <section id="home">
+        <h1>Welcome to My Portfolio</h1>
+        <p>Hello! I'm a web development student. This is my portfolio for checkpoint 2.</p>
+
+        <!-- Video put -->
+        <h3>My Video Presentation</h3>
+        <video controls width="350" style="margin: 20px;">
+            <source src="asset/video.mp4" type="video/mp4">
+        </video>
+
+        <!-- Audio  puting -->
+        <h3>Audio Introduction</h3>
+        <audio class="audio" controls>
+            <source src="asset/audio.mp3" type="audio/mp3">
+        </audio>
+    </section>
+
+    <!-- About page -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I am passionate about web development and technologies. I enjoy creating websites and learning new skills.</p>
+
+        <h3>My Skills </h3>
+        <ul>
+            <li>HTML5 / CSS3</li>
+            <li>JavaScript</li>
+            <li>Python</li>
+            <li>Design</li>
+        </ul>
+    </section>
+
+    <!-- Work -->
+    <section id="work">
+        <h2>My Work</h2>
+        <p>Here are some projects I worked on :</p>
+
+        <table>
+          <tr>
+                <th>Project</th>
+                <th>Description</th>
+                <th>Link</th>
+            </tr>
+
+            <tr>
+                <td>login interface </td>
+                <td>login interface web page </td>
+                <td><a href="#">Visit</a></td>
+            </tr>
+
+            <tr>
+                <td>mini  Website</td>
+                <td>ISET website  training</td>
+                <td><a href="#">Visit</a></td>
+            </tr>
+        </table>
+    </section>
+
+    
+    <section id="resume">
+        <h2>My Resume</h2>
+        <p>Here is a summary of my studies and experience.</p>
+
+        <ol>
+            <li><strong>2024 – Final Exam (Baccalaureate)</strong></li>
+            <li><strong>2024 – Web Development Training</strong></li>
+            <li><strong>2025 – practical training in software development and AI</strong></li>
+        </ol>
+        <div id="telech">
+
+           <a href="asset/LAZAAR KAWTHER.pdf" download>Download my resume</a>
+        </div>
+    </section>
+
+    
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form>
+            <label>Name:</label>
+            <input type="text" required>
+
+            <label>Email:</label>
+            <input type="email" required>
+
+            <label>Message:</label>
+            <textarea rows="5" required></textarea>
+
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    
+    <footer>
+        <p>© 2025 My Portfolio — All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
